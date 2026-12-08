@@ -22,6 +22,7 @@ I build AI products that are safe to ship, and small apps that people actually u
 | Project | What it is | Stack | Status |
 |---|---|---|---|
 | [**Peeboo**](https://peeboo.app) | Child-safe baby sensory app and character brand: app, bedtime stories, YouTube | Flutter, Dart | 🟢 Live / building |
+| [**docgen-eval**](https://github.com/vraghav91/docgen-eval) | Claim-level evaluation for AI-generated research papers: catches fabricated or retracted citations, wrong numbers and overclaiming before review | Python, GitHub Actions | 🟢 v0.1 |
 | [**llm-eval-playbook**](https://github.com/vraghav91/llm-eval-playbook) | Runnable release gate for a tool-calling LLM assistant: 30 evals across quality, tool calls, safety, prompt injection and PII, plus a PM playbook | Python, GitHub Actions | 🟢 v0.1 |
 | **Tap2Work** | Employee-facing GPS geofencing attendance tracker | Flutter, Firebase | 🧪 Prototype |
 | [**guardrail-patterns**](./) | Reusable patterns for safe tool calling and output filtering | Python | 🛠️ In progress |
